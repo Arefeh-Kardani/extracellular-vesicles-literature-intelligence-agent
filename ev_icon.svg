@@ -1,0 +1,23 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" fill="white"/>
+
+  <!-- Vesicle membrane -->
+  <circle cx="256" cy="256" r="185" fill="none" stroke="black" stroke-width="18"/>
+  <circle cx="256" cy="256" r="160" fill="none" stroke="black" stroke-width="8"/>
+
+  <!-- Surface particles -->
+  <circle cx="256" cy="70" r="22" fill="black"/>
+  <circle cx="425" cy="180" r="20" fill="black"/>
+  <circle cx="420" cy="330" r="20" fill="black"/>
+  <circle cx="120" cy="370" r="22" fill="black"/>
+  <circle cx="85" cy="245" r="20" fill="black"/>
+
+  <!-- Inner cargo -->
+  <circle cx="190" cy="175" r="48" fill="black"/>
+  <circle cx="325" cy="250" r="55" fill="black"/>
+  <circle cx="260" cy="355" r="58" fill="black"/>
+  <circle cx="175" cy="300" r="22" fill="black"/>
+  <circle cx="305" cy="160" r="18" fill="black"/>
+  <circle cx="250" cy="245" r="18" fill="black"/>
+  <circle cx="340" cy="365" r="18" fill="black"/>
+</svg>
